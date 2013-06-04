@@ -1,0 +1,1 @@
+Welcome to the yamj-v3 wiki!
