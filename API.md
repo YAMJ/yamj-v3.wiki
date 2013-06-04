@@ -1,4 +1,4 @@
-# Information on the API in use by YAMJ
+## Information on the API in use by YAMJ
 
 A basic API has been implemented using JSON.
 
