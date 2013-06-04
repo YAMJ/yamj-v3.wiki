@@ -1,3 +1,5 @@
+# Information on the API in use by YAMJ
+
 A basic API has been implemented using JSON.
 
 This is the first pass of an API and therefore is subject to change and update as necessary as the data model changes.
