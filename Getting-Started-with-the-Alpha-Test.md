@@ -49,6 +49,7 @@ e.g.
 
 `filescanner -d T:/Films`
 
+**WARING**: it's not recommended to put the video storage inside the yamj3 folder or subfolder. 
 **Note**: use `/` in place of `\` on windows systems to ensure that nothing is lost as the `\` can be seen as an escape character and cause issues.
 
 ## Issues
