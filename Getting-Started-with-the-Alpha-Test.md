@@ -6,7 +6,7 @@ Therefore I have set up a page at [MediaPlayerSite](http://mediaplayersite.com/Y
 You will need a MySQL database, others will be supported in the future, but for now this works well for what we are doing.
 
 If you do not have a MySQL server available to you (many NAS vendors provide packages, e.g. Synology has one), you will need to download and install MySQL from **[HERE](http://dev.mysql.com/downloads/mysql/)**
-Once installed, create a database. You can do this in phpmyadmin or from a command prompt:
+Once installed, during installation select "Server only", create a database. You can do this in phpmyadmin (linux OS) or MySQL Workbench (windows OS from **[MySQL Workbench](https://www.mysql.com/products/workbench/)**) or from a command prompt:
 
     mysql -u root -p
     mysql> create database yamj3;
@@ -20,9 +20,12 @@ I suggest you call it `yamj3` and have  a username and password the same.
 1. Download the three files (Zip x 2, WAR)
 2. Unpack the Jetty zip into a directory. You should have lib & config folders as well as a `jetty.cmd` file.
 3. Move the WAR file into the lib folder of that unpacked folder
-4. Configure the config/yamj.properties with your database settings.
+4. Configure the config/yamj.properties with your database settings. Change "yamj3.database.url=jdbc:mysql://XXX.XXX.XXX.XXX:3306/yamj3" to your local IP(v4)
 5. Unpack the FileScanner zip into a separate directory. You should have lib & config folders as well as a `filescanner.cmd` file
 6. Edit the `config/yamj-filescanner.properties` file to point to the IP address and port (default is 8888) of the core server (as above)
+7. Download the plugins (choose the one you want to use) from **[PLUGINS](http://mediaplayersite.com/YAMJv3-plugins)**
+8. In the jetty folder, create a folder called plugins. Put the plugins wanted (by ex: thetvdb and themoviedb) plugins inside this folder (do not unzip them).
+9. If you want MediaInfo, create folder called mediaInfo in the Jetty folder. Download the CLI x64 version and unzip the files in there. **[MediaInfo]https://mediaarea.net/en-us/MediaInfo/Download/Windows**
 
 ## Running the Core
 To start the YAMJ Core (database) server, you should just run the `jetty.cmd` file.
