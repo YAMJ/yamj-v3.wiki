@@ -25,7 +25,7 @@ I suggest you call it `yamj3` and have  a username and password the same.
 6. Edit the `config/yamj-filescanner.properties` file to point to the IP address and port (default is 8888) of the core server (as above)
 7. Download the plugins (choose the one you want to use) from **[PLUGINS](http://mediaplayersite.com/YAMJv3-plugins)**
 8. In the jetty folder, create a folder called plugins. Put the plugins wanted (by ex: thetvdb and themoviedb) plugins inside this folder (do not unzip them).
-9. If you want MediaInfo, create folder called mediaInfo in the Jetty folder. Download the CLI x64 version and unzip the files in there. **[MediaInfo]https://mediaarea.net/en-us/MediaInfo/Download/Windows**
+9. If you want MediaInfo, create folder called mediaInfo in the Jetty folder. Download the CLI x64 version and unzip the files in there. **[MediaInfo](https://mediaarea.net/en-us/MediaInfo/Download/Windows)**
 
 ## Running the Core
 To start the YAMJ Core (database) server, you should just run the `jetty.cmd` file.
